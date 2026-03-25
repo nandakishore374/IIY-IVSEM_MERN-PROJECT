@@ -1,0 +1,214 @@
+body{
+margin:0;
+font-family:'Segoe UI';
+}
+
+#loginSection{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+background-size:cover;
+color:white;
+}
+
+.main-title{
+font-size:42px;
+font-weight:bold;
+background:linear-gradient(45deg,#ff9800,#ff5722,#ffc107);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.form-box{
+background:rgba(255,255,255,0.1);
+padding:40px;
+border-radius:10px;
+width:360px;
+text-align:center;
+}
+
+/* INPUT TEXT STYLE */
+
+.input-group input{
+
+width:100%;
+padding:10px;
+border:none;
+border-radius:6px;
+font-size:16px;
+font-weight:bold;
+
+color:#ff9800;
+
+background:white;
+
+animation:inputTextAnim 3s infinite linear;
+
+}
+
+/* ANIMATED INPUT TEXT */
+
+@keyframes inputTextAnim{
+
+0%{
+color:#ff9800;
+}
+
+25%{
+color:#ff5722;
+}
+
+50%{
+color:#4caf50;
+}
+
+75%{
+color:#03a9f4;
+}
+
+100%{
+color:#ff9800;
+}
+
+}
+
+/* PLACEHOLDER ANIMATION */
+
+input::placeholder{
+
+animation:placeholderAnim 4s infinite linear;
+
+}
+
+@keyframes placeholderAnim{
+
+0%{
+color:#ff9800;
+}
+
+25%{
+color:#ff5722;
+}
+
+50%{
+color:#4caf50;
+}
+
+75%{
+color:#03a9f4;
+}
+
+100%{
+color:#ff9800;
+}
+
+}
+
+/* LOGIN BUTTON ANIMATION */
+
+.btn{
+
+background:linear-gradient(45deg,#ff9800,#ff5722,#ffc107);
+
+border:none;
+padding:10px;
+width:100%;
+color:white;
+font-weight:bold;
+
+animation:btnAnim 3s infinite linear;
+
+}
+
+@keyframes btnAnim{
+
+0%{
+background:#ff9800;
+}
+
+50%{
+background:#03a9f4;
+}
+
+100%{
+background:#4caf50;
+}
+
+}
+/* LOGIN INPUT COLOR ANIMATION */
+
+#loginForm input{
+
+width:80%;
+padding:10px;
+margin:8px;
+border-radius:6px;
+border:none;
+outline:none;
+
+font-size:16px;
+font-weight:bold;
+
+animation:colorText 3s infinite linear;
+
+}
+
+@keyframes colorText{
+
+0%{
+color:#ff9800;
+}
+
+25%{
+color:#ff5722;
+}
+
+50%{
+color:#4caf50;
+}
+
+75%{
+color:#03a9f4;
+}
+
+100%{
+color:#ff9800;
+}
+
+}
+
+/* LOGIN BUTTON ANIMATION */
+
+#loginForm button{
+
+background:#ff9800;
+border:none;
+padding:10px;
+width:120px;
+color:white;
+font-weight:bold;
+
+animation:btnColor 3s infinite alternate;
+
+}
+
+@keyframes btnColor{
+
+0%{
+background:#ff9800;
+}
+
+50%{
+background:#ff5722;
+}
+
+100%{
+background:#03a9f4;
+}
+
+}

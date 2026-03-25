@@ -1,0 +1,122 @@
+.content{
+margin-left:230px;
+padding:20px;
+height:100vh;
+background:
+linear-gradient(rgba(255,255,255,0.9),rgba(255,255,255,0.9)),
+url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da");
+background-size:120%;
+}
+
+.welcome-text{
+font-size:42px;
+font-weight:bold;
+text-align:center;
+background:linear-gradient(45deg,#ff9800,#ff5722,#ffc107,#4caf50);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:welcomeAnim 3s infinite alternate;
+}
+
+@keyframes welcomeAnim{
+0%{transform:scale(1);}
+100%{transform:scale(1.1);}
+}
+
+/* Animated Welcome Text */
+
+.welcome-text{
+font-size:42px;
+font-weight:bold;
+text-align:center;
+margin-bottom:30px;
+background:linear-gradient(45deg,#ff9800,#ff5722,#ffc107,#4caf50,#03a9f4);
+background-size:400%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:welcomeAnim 4s infinite linear;
+}
+
+@keyframes welcomeAnim{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* Animated Username */
+
+#userDisplay{
+font-weight:bold;
+font-size:18px;
+color:#ffcc00;
+animation:userGlow 2s infinite alternate;
+}
+
+@keyframes userGlow{
+
+0%{
+color:#ffcc00;
+text-shadow:0 0 5px #ffcc00;
+}
+
+100%{
+color:#ffffff;
+text-shadow:0 0 10px #00e5ff;
+}
+
+}
+
+/* Sidebar Menu Animation */
+
+.sidebar ul li{
+padding:12px;
+border-bottom:1px solid #34495e;
+cursor:pointer;
+transition:all 0.3s;
+}
+
+.sidebar ul li:hover{
+background:#34495e;
+color:#ffcc00;
+transform:translateX(5px);
+}
+
+/* Dashboard Cards Animation */
+
+.card{
+display:inline-block;
+background:white;
+padding:20px;
+margin:10px;
+width:200px;
+box-shadow:0 0 8px gray;
+border-radius:8px;
+text-align:center;
+animation:cardFloat 4s infinite ease-in-out;
+}
+
+@keyframes cardFloat{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
