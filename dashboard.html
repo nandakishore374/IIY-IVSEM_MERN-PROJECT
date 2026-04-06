@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>NextGen Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/animation.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="topbar">
+
+<div>
+Hi <b id="userDisplay"></b>
+</div>
+
+<div>
+
+<span onclick="changePassword()" style="margin-right:20px;cursor:pointer">
+Change Password
+</span>
+
+<span onclick="logout()" style="cursor:pointer">
+Logout
+</span>
+
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<h3>MENU</h3>
+
+<ul id="menuList"></ul>
+
+</div>
+
+<div class="content">
+
+<div id="dashboard" class="section">
+
+<div class="welcome-text">
+WELCOME TO NEXTGEN LIBRARY
+</div>
+
+<div class="card">
+<h3>Total Students</h3>
+<p id="studentCount">0</p>
+</div>
+
+<div class="card">
+<h3>Total Books</h3>
+<p id="bookCount">0</p>
+</div>
+
+</div>
+
+<div id="graph" class="section">
+
+<h2>Topic Searching Graph</h2>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<div id="issued" class="section">
+
+<h2>Students Taking Books</h2>
+
+<table>
+
+<tr>
+<th>Student</th>
+<th>Book</th>
+<th>Return</th>
+</tr>
+
+<tbody id="issuedTable"></tbody>
+
+</table>
+
+<h3>Issue Book</h3>
+
+<input id="issueStudent" placeholder="Student Name">
+
+<input id="issueBook" placeholder="Book Name">
+
+<button onclick="issueBook()">Issue</button>
+
+</div>
+
+<div id="newStudents" class="section">
+
+<h2>New Registered Students</h2>
+
+<table>
+
+<tr>
+<th>Username</th>
+</tr>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</div>
+
+<div id="requests" class="section">
+
+<h2>Book Requests</h2>
+
+<table>
+
+<tr>
+<th>Student</th>
+<th>Book</th>
+</tr>
+
+<tbody id="requestTable"></tbody>
+
+</table>
+
+</div>
+
+<div id="books" class="section">
+
+<h2>Manage Books</h2>
+
+<input id="bookName" placeholder="Enter Book Name">
+
+<button onclick="addBook()">Add Book</button>
+
+<h3>Available Books</h3>
+
+<ul id="bookList"></ul>
+
+</div>
+
+<div id="search" class="section">
+
+<h2>Topic Searching</h2>
+
+<input placeholder="Search Topic">
+
+</div>
+
+<div id="vacancy" class="section">
+
+<h2>Books Vacancy</h2>
+
+<ul id="vacancyList"></ul>
+
+</div>
+
+<div id="taken" class="section">
+
+<h2>Books Taken</h2>
+
+<ul id="takenBooks"></ul>
+
+</div>
+
+<div id="library" class="section">
+
+<h2 class="library-title">Library Vacancy</h2>
+
+<div class="seat-container">
+
+<div class="seat-box total">
+
+<h3>Total Seats</h3>
+
+<p>100</p>
+
+</div>
+
+<div class="seat-box available">
+
+<h3>Available Seats</h3>
+
+<p id="availableSeats">50</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="request" class="section">
+
+<h2>Request Book</h2>
+
+<input id="requestBookInput">
+
+<button onclick="sendBookRequest()">Request</button>
+
+<p id="requestStatus"></p>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/requests.js"></script>
+<script src="js/password.js"></script>
+
+<div class="card">
+<h3>Total Students</h3>
+<p id="studentCount">0</p>
+</div>
+
+<div class="card">
+<h3>Total Books</h3>
+<p id="bookCount">0</p>
+</div>
+
+<div class="card">
+<h3>Books Issued</h3>
+<p id="issuedCount">0</p>
+</div>
+
+<div class="card">
+<h3>Book Requests</h3>
+<p id="requestCount">0</p>
+</div>
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/animation.css">
+
+</body>
+</html>
+
+<div id="vacancy" class="section">
+
+<h2 class="vacancy-title">Books Vacancy</h2>
+
+<div class="vacancy-container">
+
+<div class="vacancy-box total">
+<h3>Total Books</h3>
+<p id="totalBooks">0</p>
+</div>
+
+<div class="vacancy-box available">
+<h3>Available Books</h3>
+<p id="availableBooks">0</p>
+</div>
+
+</div>
+
+</div>
+
+<div id="vacancy" class="section">
+
+<h2 class="library-title">Library Books Vacancy</h2>
+
+<div class="vacancy-container">
+
+<div class="vacancy-card total-books">
+<h3>Total Books</h3>
+<p id="totalBooks">0</p>
+</div>
+
+<div class="vacancy-card available-books">
+<h3>Available Books</h3>
+<p id="availableBooks">0</p>
+</div>
+
+<div id="libraryVacancy" class="section">
+
+<h2 class="vacancy-title">Library Seats Vacancy</h2>
+
+<div class="vacancy-wrapper">
+
+<div class="seat-circle">
+
+<div class="seat-inner">
+
+<h2 id="availableSeats">60</h2>
+<p>Available</p>
+
+</div>
+
+</div>
+
+<div class="seat-info">
+
+<p>Total Seats : <b id="totalSeats">100</b></p>
+<p>Occupied : <b id="occupiedSeats">40</b></p>
+
+</div>
+
+</div>
+
+</div>
+<link rel="stylesheet" href="css/animation.css">
+
+</div>
+
+</div>
+
+
+

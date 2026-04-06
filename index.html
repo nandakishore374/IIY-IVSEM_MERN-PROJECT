@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>NextGen Library System</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+
+<body>
+
+<div id="loginSection">
+
+<h1 class="main-title">NextGen Library System</h1>
+
+<div class="form-box">
+
+<div class="role-buttons">
+
+<button id="adminBtn" onclick="selectRole('admin')" class="active">Admin</button>
+
+<button id="studentBtn" onclick="selectRole('student')">Student</button>
+
+</div>
+
+<div id="loginForm">
+
+<input type="text" id="username" placeholder="Username"><br><br>
+
+<input type="password" id="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<div id="signupLink" onclick="showSignup()" style="display:none">
+
+New Student? Sign Up
+
+</div>
+
+</div>
+
+<div id="signupForm" style="display:none">
+
+<h3>Student Sign Up</h3>
+
+<input id="newUser" placeholder="Username"><br><br>
+
+<input id="newPass" placeholder="Password"><br><br>
+
+<input id="mobile" placeholder="Mobile"><br><br>
+
+<button onclick="registerStudent()">Register</button>
+
+<div onclick="showLogin()">Back</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/password.js"></script>
+
+<head>
+
+<title>NextGen Library System</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+
+</body>
+</html>
